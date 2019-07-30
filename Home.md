@@ -1,6 +1,6 @@
 Welcome to the BlackBricks-Knowledge-Base wiki!
 
-Config 
+Config
 Model
 Services
 UI
