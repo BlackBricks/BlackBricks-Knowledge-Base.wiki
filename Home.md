@@ -1,10 +1,10 @@
 Welcome to the BlackBricks-Knowledge-Base wiki!
 
-Config<br>
-Model
-Services
-UI
-Utils
+* Config
+* Model
+* Services
+* UI
+* Utils
 
 ```swift
 class ExampleClass {
