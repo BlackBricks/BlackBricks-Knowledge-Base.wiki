@@ -2,6 +2,7 @@ Welcome to the BlackBricks-Knowledge-Base wiki!
 
 * Config
 * Model
+* Resources
 * Services
 * UI
 * Utils
