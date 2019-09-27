@@ -1,0 +1,4 @@
+- Split task on (UI, business logic) tasks
+- Split task on smaller not splittable tasks
+- Estimate task and consider these factors: dependency level in system, algorithm complexity
+- Multiply by coefficient of novelty: familiar - 1, have heard - 1.5, don't know - 2
