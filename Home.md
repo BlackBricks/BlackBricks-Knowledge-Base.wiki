@@ -2,6 +2,7 @@ Welcome to the BlackBricks-Knowledge-Base wiki!
 
 # Common
 
+[Task estimate algorithm](Task-estimate-algorithm)
 
 # iOS
 
