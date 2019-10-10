@@ -5,7 +5,7 @@ Welcome to the BlackBricks-Knowledge-Base wiki!
 
 # iOS
 
-[iOS Swift project structure](iOS Swift project structure)
+[iOS Swift project structure](iOS-Swift-project-structure)
 
 [Swift code style](https://github.com/raywenderlich/swift-style-guide)
 
