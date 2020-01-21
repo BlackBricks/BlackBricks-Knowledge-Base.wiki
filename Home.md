@@ -12,4 +12,6 @@ Welcome to the BlackBricks-Knowledge-Base wiki!
 
 [Swift class structure](Swift-class-structure)
 
+[Java class structure](Java-class-structure)
+
 # Android
