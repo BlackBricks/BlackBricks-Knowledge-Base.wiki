@@ -1,5 +1,6 @@
 ```java
 class ExampleClass {
+    // MARK: - Interfaces
     // MARK: - Enums
     // MARK: - Public constants  
     // MARK: - Public variables
