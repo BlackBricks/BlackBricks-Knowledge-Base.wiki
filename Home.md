@@ -4,6 +4,8 @@ Welcome to the BlackBricks-Knowledge-Base wiki!
 
 (Task-estimate-algorithm)
 
+https://github.com/mgp/book-notes/blob/master/code-complete.markdown
+
 # iOS
 
 [iOS Swift project structure](iOS-Swift-project-structure)
