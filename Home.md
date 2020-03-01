@@ -6,7 +6,7 @@ Welcome to the BlackBricks-Knowledge-Base wiki!
 
 https://github.com/mgp/book-notes/blob/master/code-complete.markdown
 
-["Code-complete"-key-points]
+["Code-complete"-key-points]("Code-complete"-key-points)
 
 # iOS
 
