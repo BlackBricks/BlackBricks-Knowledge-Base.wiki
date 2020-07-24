@@ -11,6 +11,8 @@ class ExampleClass {
     // MARK: - Public methods
     // MARK: - Private methods
     // MARK: - Interface Conformance
+    // MARK: - Interface name 1
+    // MARK: - Interface name 2
     // MARK: - Nested classes
 }
 ```
